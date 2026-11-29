@@ -19,7 +19,7 @@
             "open_issues": 189,
             "owner": "MinecraftForge",
             "repo": "MinecraftForge",
-            "stars": 7873,
+            "stars": 7876,
             "topics": [
               "forge",
               "java",
@@ -99,11 +99,11 @@
                 "id": 237553513,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T02:40:49Z",
+                "last_commit": "2026-11-28T21:19:29Z",
                 "open_issues": 175,
                 "owner": "CaffeineMC",
                 "repo": "sodium",
-                "stars": 5868,
+                "stars": 5870,
                 "topics": [
                   "fabric",
                   "minecraft",
@@ -191,7 +191,7 @@
                 "open_issues": 435,
                 "owner": "AppliedEnergistics",
                 "repo": "Applied-Energistics-2",
-                "stars": 1845,
+                "stars": 1846,
                 "topics": [
                   "applied-energistics",
                   "appliedenergistics",
@@ -218,7 +218,7 @@
                 "id": 15870488,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T10:52:23Z",
+                "last_commit": "2026-11-29T15:54:57Z",
                 "open_issues": 105,
                 "owner": "VazkiiMods",
                 "repo": "Botania",
@@ -285,7 +285,7 @@
                 "open_issues": 435,
                 "owner": "AppliedEnergistics",
                 "repo": "Applied-Energistics-2",
-                "stars": 1845,
+                "stars": 1846,
                 "topics": [
                   "applied-energistics",
                   "appliedenergistics",
@@ -352,7 +352,7 @@
                 "id": 944926,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-16T12:11:28Z",
+                "last_commit": "2026-11-29T11:22:43Z",
                 "open_issues": 171,
                 "owner": "EngineHub",
                 "repo": "WorldEdit",
@@ -398,7 +398,7 @@
             "open_issues": 68,
             "owner": "ViaVersion",
             "repo": "ViaVersion",
-            "stars": 1658,
+            "stars": 1659,
             "topics": [
               "bukkit",
               "bungeecord",
@@ -434,7 +434,7 @@
             "open_issues": 118,
             "owner": "PlayPro",
             "repo": "CoreProtect",
-            "stars": 1009,
+            "stars": 1007,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:29.946Z"
@@ -622,7 +622,7 @@
                 "open_issues": 127,
                 "owner": "itzg",
                 "repo": "docker-minecraft-server",
-                "stars": 14583,
+                "stars": 14586,
                 "topics": [
                   "docker-image",
                   "dockerfiles",
@@ -645,8 +645,8 @@
                 "id": 284546536,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T06:12:37Z",
-                "open_issues": 56,
+                "last_commit": "2026-11-29T09:52:17Z",
+                "open_issues": 55,
                 "owner": "minekube",
                 "repo": "gate",
                 "stars": 1092,
@@ -904,7 +904,7 @@
                 "open_issues": 191,
                 "owner": "Amulet-Team",
                 "repo": "Amulet-Map-Editor",
-                "stars": 2260,
+                "stars": 2263,
                 "topics": [
                   "3rd-party",
                   "amulet",
@@ -978,11 +978,11 @@
                 "id": 37844001,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T12:26:22Z",
-                "open_issues": 549,
+                "last_commit": "2026-11-29T12:48:33Z",
+                "open_issues": 557,
                 "owner": "HMCL-dev",
                 "repo": "HMCL",
-                "stars": 11098,
+                "stars": 11115,
                 "topics": [
                   "javafx",
                   "minecraft",
@@ -1007,7 +1007,7 @@
                 "open_issues": 304,
                 "owner": "MultiMC",
                 "repo": "Launcher",
-                "stars": 4705,
+                "stars": 4704,
                 "topics": [
                   "c-plus-plus",
                   "launcher",
@@ -1029,11 +1029,11 @@
                 "id": 95660324,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:25:52Z",
-                "open_issues": 58,
+                "last_commit": "2026-11-29T03:36:46Z",
+                "open_issues": 57,
                 "owner": "Voxelum",
                 "repo": "x-minecraft-launcher",
-                "stars": 1726,
+                "stars": 1729,
                 "topics": [
                   "curseforge",
                   "custom-minecraft-launcher",
@@ -1153,7 +1153,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:08:43.444Z",
+    "last_updated": "2026-11-29T17:07:45.751Z",
     "original_repository_info": {
       "archived": false,
       "description": "📝 The curated list of awesome things related to Minecraft.",
